@@ -91,7 +91,7 @@ export async function getChangeLogJSON({
     }
     logger.debug(
       { manager, depName, sourceUrl },
-      'Repository URL does not match any known hosts - skipping changelog retrieval'
+      'Repository URL does not match any known github hosts - skipping changelog retrieval'
     );
     return null;
   }
