@@ -11,6 +11,10 @@ describe('config/decrypt/openpgp', () => {
   describe('decryptConfig()', () => {
     let config: RenovateConfig;
 
+    beforeAll(() => {
+      process.env.RENOVATE_X_USE_OPENPGP = 'true';
+    });
+
     beforeEach(() => {
       jest.resetModules();
       config = {};
